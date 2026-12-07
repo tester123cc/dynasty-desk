@@ -13,9 +13,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: QB report (one-off)
-        run: node scripts/qb-report.mjs
-        continue-on-error: true
       - run: node scripts/fetch-data.mjs
       - name: Record the site's trade ideas
         run: |
